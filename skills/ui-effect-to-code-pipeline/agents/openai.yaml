@@ -1,0 +1,7 @@
+interface:
+  display_name: "效果图到代码流水线 / UI Effect to Code"
+  short_description: "效果图 → UI Schema → 资产板 → 透明 PNG → 页面代码。"
+  default_prompt: "使用 $ui-effect-to-code-pipeline，先生成效果图，再生成 UI Schema JSON、资产板与透明 PNG 资产，最后还原目标页面代码。"
+
+policy:
+  allow_implicit_invocation: true

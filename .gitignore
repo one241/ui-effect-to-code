@@ -1,0 +1,27 @@
+# 系统
+.DS_Store
+
+# 依赖
+node_modules/
+vendor/
+.venv/
+venv/
+__pycache__/
+
+# 环境变量
+.env
+.env.*
+!.env.example
+
+# 密钥与签名
+*.pem
+*.key
+*.p12
+*.pfx
+*.jks
+*.keystore
+*.mobileprovision
+
+# 流水线产物（按需保留示例产物时改为白名单）
+output/
+*.log
